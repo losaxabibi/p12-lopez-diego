@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Canal Atom 10 en formato RFC 4287-->
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
+  <!--Identificador permanente del feed-->
+  <id>https://losaxabibi.github.io/p12-lopez-diego/atom.xml</id>
+  <title>Fitness Masculino, Hipertrofia y Biomecánica</title>
+  <subtitle>Artículos sobre hipertrofia, biomecánica de ejercicios, nutrición y el método Heavy Duty de Mike Mentzer</subtitle>
+  <!--Fecha de última modificación en formato RFC 3339-->
+  <updated>2026-12-29T19:42:00+01:00</updated>
+  <author>
+    <name>Diego López</name>
+  </author>
+  <link href="https://losaxabibi.github.io/p12-lopez-diego/" rel="alternate" type="text/html"/>
+  <link href="https://losaxabibi.github.io/p12-lopez-diego/atom.xml" rel="self" type="application/atom+xml"/>
+
+  <entry>
+    <!--Identificador único que no debe cambiar nunca-->
+    <id>https://losaxabibi.github.io/p12-lopez-diego/entradas/2026-12-29-biomecanica-press-banca.html</id>
+    <title>Biomecánica del press de banca: protege tus hombros y mueve más peso</title>
+    <updated>2026-12-29T18:19:00+01:00</updated>
+    <published>2026-12-29T18:19:00+01:00</published>
+    <link href="https://losaxabibi.github.io/p12-lopez-diego/entradas/2026-12-29-biomecanica-press-banca.html" rel="alternate" type="text/html"/>
+    <summary>Cómo alinear codos, escápulas y muñecas en el press de banca para maximizar el estímulo en el pectoral y reducir el riesgo de lesión en el hombro</summary>
+    <!--Entidades &lt; y &gt; representan < y > escapados para que XML no confunda el HTML con etiquetas del feed-->
+    <content type="html">&lt;p&gt;El press de banca es uno de los ejercicios rey para el tren superior, pero también el causante de muchas molestias de hombro cuando se ejecuta sin atender a la biomecánica básica&lt;/p&gt;
+&lt;h2&gt;Claves técnicas&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Retracción y depresión escapular:&lt;/strong&gt; junta las escápulas atrás y bájalas hacia los bolsillos traseros del pantalón Esto crea una base estable y deja al pectoral en mejor línea de tiro&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Ángulo de los codos:&lt;/strong&gt; evita abrir los codos a 90 grados en forma de cruz Un ángulo de entre 45 y 70 grados respecto al torso reduce el estrés articular y mejora la transferencia de fuerza&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Trayectoria en curva:&lt;/strong&gt; la barra no sube y baja totalmente recta; baja hacia la parte inferior del esternón y sube ligeramente hacia atrás, en dirección a los hombros&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://losaxabibi.github.io/p12-lopez-diego/entradas/2026-12-29-mike-mentzer-heavy-duty.html</id>
+    <title>Mike Mentzer y el método Heavy Duty: ¿menos volumen y más intensidad?</title>
+    <updated>2026-12-29T18:00:00+01:00</updated>
+    <published>2026-12-29T18:00:00+01:00</published>
+    <link href="https://losaxabibi.github.io/p12-lopez-diego/entradas/2026-12-29-mike-mentzer-heavy-duty.html" rel="alternate" type="text/html"/>
+    <summary>Análisis del sistema Heavy Duty de Mike Mentzer: una sola serie efectiva al fallo muscular, cadencia controlada y máxima recuperación para estimular la hipertrofia</summary>
+    <!--En Atom con type="html" se usa &lt; y &gt; escapados en vez de CDATA-->
+    <content type="html">&lt;p&gt;En el mundo de la hipertrofia suele asumirse que más horas en el gimnasio significan más músculo &lt;strong&gt;Mike Mentzer&lt;/strong&gt; defendió exactamente lo contrario con su sistema &lt;strong&gt;Heavy Duty&lt;/strong&gt;: entrenar con la mínima dosis efectiva a la máxima intensidad posible&lt;/p&gt;
+&lt;h2&gt;Los pilares del Heavy Duty&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Alta intensidad (al fallo):&lt;/strong&gt; en lugar de hacer 4 series guardándote repeticiones, buscas una serie efectiva ejecutada con técnica estricta hasta el fallo muscular momentáneo&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Cadencia controlada:&lt;/strong&gt; evitar el impulso Subir el peso de forma firme, mantener una pausa breve en la contracción y bajar de forma lenta y controlada (3-4 segundos en la fase excéntrica)&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Recuperación como prioridad:&lt;/strong&gt; el músculo no crece mientras entrenas, crece cuando descansas Si no progresas en cargas o repeticiones, Mentzer recomendaba añadir más días de descanso antes que añadir más series&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;¿Funciona para todos?&lt;/h2&gt;
+&lt;p&gt;Para principiantes puede ser difícil llegar al fallo real con buena técnica Sin embargo, para intermedios y avanzados que se estancan por exceso de fatiga, aplicar un enfoque de bajo volumen y alta intensidad suele desbloquear el progreso&lt;/p&gt;</content>
+  </entry>
+</feed>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Canal RSS 20 para lectores como Inoreader-->
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Fitness Masculino, Hipertrofia y Biomecánica</title>
+    <link>https://losaxabibi.github.io/p12-lopez-diego/</link>
+    <description>Artículos sobre hipertrofia, biomecánica de ejercicios, nutrición y el método Heavy Duty de Mike Mentzer</description>
+    <language>es-es</language>
+    <!--Fecha de última actualización en formato RFC 822-->
+    <lastBuildDate>Tue, 29 Dec 2026 19:42:00 +0100</lastBuildDate>
+    <!--Enlace a este mismo XML para autodescripción-->
+    <atom:link href="https://losaxabibi.github.io/p12-lopez-diego/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Biomecánica del press de banca: protege tus hombros y mueve más peso</title>
+      <link>https://losaxabibi.github.io/p12-lopez-diego/entradas/2026-12-29-biomecanica-press-banca.html</link>
+      <!--Identificador único que no debe cambiar nunca-->
+      <guid isPermaLink="true">https://losaxabibi.github.io/p12-lopez-diego/entradas/2026-12-29-biomecanica-press-banca.html</guid>
+      <pubDate>Tue, 29 Dec 2026 18:19:00 +0100</pubDate>
+      <!--CDATA permite meter HTML sin que XML lo lea como etiquetas propias-->
+      <description><![CDATA[<p>Cómo alinear codos, escápulas y muñecas en el press de banca para maximizar el estímulo en el pectoral y reducir el riesgo de lesión en el hombro</p>]]></description>
+    </item>
+    <item>
+      <title>Mike Mentzer y el método Heavy Duty: ¿menos volumen y más intensidad?</title>
+      <link>https://losaxabibi.github.io/p12-lopez-diego/entradas/2026-12-29-mike-mentzer-heavy-duty.html</link>
+      <guid isPermaLink="true">https://losaxabibi.github.io/p12-lopez-diego/entradas/2026-12-29-mike-mentzer-heavy-duty.html</guid>
+      <pubDate>Tue, 29 Dec 2026 18:00:00 +0100</pubDate>
+      <description><![CDATA[<p>Análisis del sistema Heavy Duty de Mike Mentzer: una sola serie efectiva al fallo muscular, cadencia controlada y máxima recuperación para estimular la hipertrofia</p>]]></description>
+    </item>
+  </channel>
+</rss>
