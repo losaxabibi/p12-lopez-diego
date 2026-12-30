@@ -7,9 +7,18 @@
     <description>Artículos sobre hipertrofia, biomecánica de ejercicios, nutrición y el método Heavy Duty de Mike Mentzer</description>
     <language>es-es</language>
     <!--Fecha de última actualización en formato RFC 822-->
-    <lastBuildDate>Tue, 29 Dec 2026 19:42:00 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:02:00 +0100</lastBuildDate>
     <!--Enlace a este mismo XML para autodescripción-->
     <atom:link href="https://losaxabibi.github.io/p12-lopez-diego/rss.xml" rel="self" type="application/rss+xml"/>
+    
+    <item>
+      <title>Superávit Calórico</title>
+      <link>https://losaxabibi.github.io/p12-lopez-diego/entradas/2026-12-30-superavit-proteina-hipertrofia.html</link>
+      <guid isPermaLink="true">https://losaxabibi.github.io/p12-lopez-diego/entradas/2026-12-30-superavit-proteina-hipertrofia.html</guid>
+      <pubDate>Wed, 30 Dec 2026 22:02:00 +0100</pubDate>
+      <description><![CDATA[<p>Importancia de la alimentación en el entrenamiento de hipertrofia</p>]]></description>
+    </item>
+
     <item>
       <title>Biomecánica del press de banca: protege tus hombros y mueve más peso</title>
       <link>https://losaxabibi.github.io/p12-lopez-diego/entradas/2026-12-29-biomecanica-press-banca.html</link>
@@ -19,6 +28,7 @@
       <!--CDATA permite meter HTML sin que XML lo lea como etiquetas propias-->
       <description><![CDATA[<p>Cómo alinear codos, escápulas y muñecas en el press de banca para maximizar el estímulo en el pectoral y reducir el riesgo de lesión en el hombro</p>]]></description>
     </item>
+
     <item>
       <title>Mike Mentzer y el método Heavy Duty: ¿menos volumen y más intensidad?</title>
       <link>https://losaxabibi.github.io/p12-lopez-diego/entradas/2026-12-29-mike-mentzer-heavy-duty.html</link>

@@ -6,12 +6,29 @@
   <title>Fitness Masculino, Hipertrofia y Biomecánica</title>
   <subtitle>Artículos sobre hipertrofia, biomecánica de ejercicios, nutrición y el método Heavy Duty de Mike Mentzer</subtitle>
   <!--Fecha de última modificación en formato RFC 3339-->
-  <updated>2026-12-29T19:42:00+01:00</updated>
+  <updated>2026-12-30T22:15:00+01:00</updated>
   <author>
     <name>Diego López</name>
   </author>
   <link href="https://losaxabibi.github.io/p12-lopez-diego/" rel="alternate" type="text/html"/>
   <link href="https://losaxabibi.github.io/p12-lopez-diego/atom.xml" rel="self" type="application/atom+xml"/>
+
+  <entry>
+    <id>https://losaxabibi.github.io/p12-lopez-diego/entradas/2026-12-30-superavit-proteina-hipertrofia.html</id>
+    <title>Superávit Calórico</title>
+    <updated>2026-12-30T22:12:00+01:00</updated>
+    <published>2026-12-30T22:12:00+01:00</published>
+    <link href="https://losaxabibi.github.io/p12-lopez-diego/entradas/2026-12-30-superavit-proteina-hipertrofia.html" rel="alternate" type="text/html"/>
+    <summary>Importancia de la alimentación en el entrenamiento de hipertrofia</summary>
+    <content type="html">&lt;p&gt;Entrenar duro sin dar materia prima al cuerpo es como contratar albañiles sin llevar ladrillos. Para ganar masa muscular limpia no hace falta comer hasta reventar.&lt;/p&gt;
+&lt;h2&gt;Números prácticos&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Proteína diaria:&lt;/strong&gt; entre 1,6 y 2,2 gramos por kilo de peso corporal repartidos en 3 o 4 comidas.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Superávit moderado:&lt;/strong&gt; entre 200 y 350 kcal por encima de tu mantenimiento. Más que eso suele traducirse en más grasa, no en más músculo.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Carbohidratos alrededor del entreno:&lt;/strong&gt; arroz, patata, avena o fruta antes y después ayudan a rendir mejor y reponer glucógeno.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Una comida post-entreno simple y barata: arroz blanco, pechuga de pollo o huevos y un poco de aceite de oliva virgen extra.&lt;/p&gt;</content>
+  </entry>
 
   <entry>
     <!--Identificador único que no debe cambiar nunca-->
@@ -30,6 +47,7 @@
   &lt;li&gt;&lt;strong&gt;Trayectoria en curva:&lt;/strong&gt; la barra no sube y baja totalmente recta; baja hacia la parte inferior del esternón y sube ligeramente hacia atrás, en dirección a los hombros&lt;/li&gt;
 &lt;/ul&gt;</content>
   </entry>
+  
   <entry>
     <id>https://losaxabibi.github.io/p12-lopez-diego/entradas/2026-12-29-mike-mentzer-heavy-duty.html</id>
     <title>Mike Mentzer y el método Heavy Duty: ¿menos volumen y más intensidad?</title>
