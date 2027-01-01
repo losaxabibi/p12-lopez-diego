@@ -3,10 +3,10 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <!--Identificador permanente del feed-->
   <id>https://losaxabibi.github.io/p12-lopez-diego/atom.xml</id>
-  <title>Fitness Masculino, Hipertrofia y Biomecánica</title>
+  <title>Blog de Fitness e Hipertrofia</title> <!--Mismo título que en index, rss...-->
   <subtitle>Artículos sobre hipertrofia, biomecánica de ejercicios, nutrición y el método Heavy Duty de Mike Mentzer</subtitle>
   <!--Fecha de última modificación en formato RFC 3339-->
-  <updated>2027-01-01T20:23:00+01:00</updated>
+  <updated>2027-01-01T21:03:00+01:00</updated>
   <author>
     <name>Diego López Ferrer</name>
   </author>
@@ -32,11 +32,11 @@
   </entry>
 
   <entry>
-    <id>https://losaxabibi.github.io/p12-lopez-diego/entradas/2027-01-01-homenaje-dorian-yates-mentalidad-heavy-duty.html</id>
+    <id>https://losaxabibi.github.io/p12-lopez-diego/entradas/2027-01-01-dorian-yates-blood-n-guts.html</id>
     <title>Ser el número uno del mundo - Dorian Yates</title>
     <updated>2027-01-01T18:25:00+01:00</updated>
     <published>2027-01-01T18:25:00+01:00</published>
-    <link href="https://losaxabibi.github.io/p12-lopez-diego/entradas/2027-01-01-homenaje-dorian-yates-mentalidad-heavy-duty.html" rel="alternate" type="text/html"/>
+    <link href="https://losaxabibi.github.io/p12-lopez-diego/entradas/2027-01-01-dorian-yates-blood-n-guts.html" rel="alternate" type="text/html"/>
     <summary>Homenaje a Dorian Yates, su mentalidad extrema frente a Mike Mentzer y cómo adaptó Heavy Duty a su sistema Blood and Guts.</summary>
     <content type="html">&lt;p&gt;En la historia del culturismo moderno, pocos nombres representan tan bien la frontera entre la filosofía y la brutalidad física como &lt;strong&gt;Dorian Yates&lt;/strong&gt;. Seis veces Mr. Olympia, &lt;em&gt;The Shadow&lt;/em&gt; demostró que la intensidad real no es un concepto teórico: es un umbral psicológico que casi nadie está dispuesto a cruzar.&lt;/p&gt;
 &lt;blockquote&gt;
