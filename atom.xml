@@ -6,7 +6,7 @@
   <title>Blog de Fitness e Hipertrofia</title> <!--Mismo título que en index, rss...-->
   <subtitle>Artículos sobre hipertrofia, biomecánica de ejercicios, nutrición y el método Heavy Duty de Mike Mentzer</subtitle>
   <!--Fecha de última modificación en formato RFC 3339-->
-  <updated>2027-01-01T21:03:00+01:00</updated>
+  <updated>2027-01-01T22:29:00+01:00</updated>
   <author>
     <name>Diego López Ferrer</name>
   </author>
@@ -37,12 +37,17 @@
     <updated>2027-01-01T18:25:00+01:00</updated>
     <published>2027-01-01T18:25:00+01:00</published>
     <link href="https://losaxabibi.github.io/p12-lopez-diego/entradas/2027-01-01-dorian-yates-blood-n-guts.html" rel="alternate" type="text/html"/>
+    <link href="https://losaxabibi.github.io/p12-lopez-diego/audio/dorian.mp3" rel="enclosure" type="audio/mpeg" length="397595"/>
     <summary>Homenaje a Dorian Yates, su mentalidad extrema frente a Mike Mentzer y cómo adaptó Heavy Duty a su sistema Blood and Guts.</summary>
     <content type="html">&lt;p&gt;En la historia del culturismo moderno, pocos nombres representan tan bien la frontera entre la filosofía y la brutalidad física como &lt;strong&gt;Dorian Yates&lt;/strong&gt;. Seis veces Mr. Olympia, &lt;em&gt;The Shadow&lt;/em&gt; demostró que la intensidad real no es un concepto teórico: es un umbral psicológico que casi nadie está dispuesto a cruzar.&lt;/p&gt;
 &lt;blockquote&gt;
   &lt;p&gt;&amp;ldquo;Imagine you&amp;rsquo;re doing a set, and you&amp;rsquo;re doing absolutely as much as you can, and you think that you&amp;rsquo;ve failed&amp;hellip; but some nasty looking dude comes up and puts a gun right to your head, and said if you don&amp;rsquo;t do 1 more rep I&amp;rsquo;m going to blow your brains out&amp;hellip; could you do 1 more?&amp;rdquo;&lt;/p&gt;
   &lt;footer&gt;&amp;mdash; Dorian Yates&lt;/footer&gt;
 &lt;/blockquote&gt;
+&lt;audio controls preload=&quot;metadata&quot;&gt;
+  &lt;source src=&quot;https://losaxabibi.github.io/p12-lopez-diego/audio/dorian.mp3&quot; type=&quot;audio/mpeg&quot;&gt;
+  Tu navegador no soporta audio HTML5.
+&lt;/audio&gt;
 &lt;h2&gt;Mentalidad y entrenamiento: Yates vs Mike Mentzer&lt;/h2&gt;
 &lt;p&gt;A menudo se mete a ambos en el mismo saco por su rechazo al volumen basura, pero su enfoque diverge en puntos clave:&lt;/p&gt;
 &lt;ul&gt;

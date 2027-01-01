@@ -7,7 +7,7 @@
     <description>Artículos sobre hipertrofia, biomecánica de ejercicios, nutrición y el método Heavy Duty de Mike Mentzer</description>
     <language>es-es</language>
     <!--Fecha de última actualización en formato RFC 822-->
-    <lastBuildDate>Fri, 01 Jan 2027 21:03:00 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 22:27:00 +0100</lastBuildDate>
     <!--Enlace a este mismo XML para autodescripción-->
     <atom:link href="https://losaxabibi.github.io/p12-lopez-diego/rss.xml" rel="self" type="application/rss+xml"/>
     
@@ -25,6 +25,7 @@
       <guid isPermaLink="true">https://losaxabibi.github.io/p12-lopez-diego/entradas/2027-01-01-dorian-yates-blood-n-guts.html</guid>
       <pubDate>Fri, 01 Jan 2027 18:25:00 +0100</pubDate>
       <description><![CDATA[<p>Homenaje a Dorian Yates, su mentalidad extrema frente a Mike Mentzer y cómo adaptó Heavy Duty a su sistema Blood and Guts.</p>]]></description>
+      <enclosure url="https://losaxabibi.github.io/p12-lopez-diego/audio/dorian.mp3" length="397595" type="audio/mpeg"/>
     </item>
 
     <item>
