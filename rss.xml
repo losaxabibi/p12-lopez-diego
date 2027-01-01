@@ -7,12 +7,20 @@
     <description>Artículos sobre hipertrofia, biomecánica de ejercicios, nutrición y el método Heavy Duty de Mike Mentzer</description>
     <language>es-es</language>
     <!--Fecha de última actualización en formato RFC 822-->
-    <lastBuildDate>Fri, 01 Jan 2027 18:25:00 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 20:15:00 +0100</lastBuildDate>
     <!--Enlace a este mismo XML para autodescripción-->
     <atom:link href="https://losaxabibi.github.io/p12-lopez-diego/rss.xml" rel="self" type="application/rss+xml"/>
     
     <item>
-      <title>Dorian Yates: homenaje a la mentalidad extrema y el contraste con Mike Mentzer</title>
+      <title>La importancia del descanso</title> <!--El título es mejor que coincida con los que están en index.html-->
+      <link>https://losaxabibi.github.io/p12-lopez-diego/entradas/2027-01-01-descanso-sueno-cortisol.html</link>
+      <guid isPermaLink="true">https://losaxabibi.github.io/p12-lopez-diego/entradas/2027-01-01-descanso-sueno-cortisol.html</guid>
+      <pubDate>Fri, 01 Jan 2027 20:03:00 +0100</pubDate>
+      <description><![CDATA[<p>Puedes tener la mejor rutina del mundo y la dieta clavada, pero si duermes 5 horas cada noche estás tirando parte del trabajo a la basura.</p>]]></description>
+    </item>
+
+    <item>
+      <title>Ser el número uno del mundo - Dorian Yates</title>
       <link>https://losaxabibi.github.io/p12-lopez-diego/entradas/2027-01-01-homenaje-dorian-yates-mentalidad-heavy-duty.html</link>
       <guid isPermaLink="true">https://losaxabibi.github.io/p12-lopez-diego/entradas/2027-01-01-homenaje-dorian-yates-mentalidad-heavy-duty.html</guid>
       <pubDate>Fri, 01 Jan 2027 18:25:00 +0100</pubDate>
@@ -36,7 +44,7 @@
     </item>
 
     <item>
-      <title>Biomecánica del press de banca: protege tus hombros y mueve más peso</title>
+      <title>Biomecánica del press de banca</title>
       <link>https://losaxabibi.github.io/p12-lopez-diego/entradas/2026-12-29-biomecanica-press-banca.html</link>
       <!--Identificador único que no debe cambiar nunca-->
       <guid isPermaLink="true">https://losaxabibi.github.io/p12-lopez-diego/entradas/2026-12-29-biomecanica-press-banca.html</guid>
@@ -46,7 +54,7 @@
     </item>
 
     <item>
-      <title>Mike Mentzer y el método Heavy Duty: ¿menos volumen y más intensidad?</title>
+      <title>Mike Mentzer y el método Heavy Duty</title>
       <link>https://losaxabibi.github.io/p12-lopez-diego/entradas/2026-12-29-mike-mentzer-heavy-duty.html</link>
       <guid isPermaLink="true">https://losaxabibi.github.io/p12-lopez-diego/entradas/2026-12-29-mike-mentzer-heavy-duty.html</guid>
       <pubDate>Tue, 29 Dec 2026 18:00:00 +0100</pubDate>

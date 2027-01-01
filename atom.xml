@@ -6,16 +6,34 @@
   <title>Fitness Masculino, Hipertrofia y Biomecánica</title>
   <subtitle>Artículos sobre hipertrofia, biomecánica de ejercicios, nutrición y el método Heavy Duty de Mike Mentzer</subtitle>
   <!--Fecha de última modificación en formato RFC 3339-->
-  <updated>2027-01-01T18:40:00+01:00</updated>
+  <updated>2027-01-01T20:23:00+01:00</updated>
   <author>
-    <name>Diego López</name>
+    <name>Diego López Ferrer</name>
   </author>
   <link href="https://losaxabibi.github.io/p12-lopez-diego/" rel="alternate" type="text/html"/>
   <link href="https://losaxabibi.github.io/p12-lopez-diego/atom.xml" rel="self" type="application/atom+xml"/>
 
   <entry>
+    <id>https://losaxabibi.github.io/p12-lopez-diego/entradas/2027-01-01-descanso-sueno-cortisol.html</id>
+    <title>La importancia del descanso</title> <!--Dejar el mismo título que en index y en rss-->
+    <updated>2027-01-01T20:03:00+01:00</updated>
+    <published>2027-01-01T20:03:00+01:00</published>
+    <link href="https://losaxabibi.github.io/p12-lopez-diego/entradas/2027-01-01-descanso-sueno-cortisol.html" rel="alternate" type="text/html"/>
+    <summary>Puedes tener la mejor rutina del mundo y la dieta clavada, pero si duermes 5 horas cada noche estás tirando parte del trabajo a la basura.</summary>
+    <content type="html">&lt;p&gt;Puedes tener la mejor rutina del mundo y la dieta clavada, pero si duermes 5 horas cada noche estás tirando parte del trabajo a la basura.&lt;/p&gt;
+&lt;h2&gt;Qué ocurre cuando descansas mal:&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Peor rendimiento:&lt;/strong&gt; baja la fuerza máxima y la tolerancia al esfuerzo en el gimnasio.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Recuperación más lenta:&lt;/strong&gt; durante el sueño profundo es cuando el organismo prioriza la reparación tisular y regula mejor el entorno hormonal.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Más hambre:&lt;/strong&gt; la falta de sueño desajusta las señales de apetito y favorece picoteos innecesarios.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Mayores niveles de estrés:&lt;/strong&gt; Dormir poco y mal aumenta el cortisol y se traduce en enfadarse con mayor facilidad.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Intenta asegurar entre 7 y 9 horas de sueño de calidad, evitando pantallas intensas justo antes de acostarte. Leer también ayuda a dormir antes y mejor.&lt;/p&gt;</content>
+  </entry>
+
+  <entry>
     <id>https://losaxabibi.github.io/p12-lopez-diego/entradas/2027-01-01-homenaje-dorian-yates-mentalidad-heavy-duty.html</id>
-    <title>Dorian Yates: homenaje a la mentalidad extrema y el contraste con Mike Mentzer</title>
+    <title>Ser el número uno del mundo - Dorian Yates</title>
     <updated>2027-01-01T18:25:00+01:00</updated>
     <published>2027-01-01T18:25:00+01:00</published>
     <link href="https://losaxabibi.github.io/p12-lopez-diego/entradas/2027-01-01-homenaje-dorian-yates-mentalidad-heavy-duty.html" rel="alternate" type="text/html"/>
@@ -80,7 +98,7 @@
   <entry>
     <!--Identificador único que no debe cambiar nunca-->
     <id>https://losaxabibi.github.io/p12-lopez-diego/entradas/2026-12-29-biomecanica-press-banca.html</id>
-    <title>Biomecánica del press de banca: protege tus hombros y mueve más peso</title>
+    <title>Biomecánica del press de banca</title>
     <updated>2026-12-29T18:19:00+01:00</updated>
     <published>2026-12-29T18:19:00+01:00</published>
     <link href="https://losaxabibi.github.io/p12-lopez-diego/entradas/2026-12-29-biomecanica-press-banca.html" rel="alternate" type="text/html"/>
@@ -97,7 +115,7 @@
   
   <entry>
     <id>https://losaxabibi.github.io/p12-lopez-diego/entradas/2026-12-29-mike-mentzer-heavy-duty.html</id>
-    <title>Mike Mentzer y el método Heavy Duty: ¿menos volumen y más intensidad?</title>
+    <title>Mike Mentzer y el método Heavy Duty</title>
     <updated>2026-12-29T18:00:00+01:00</updated>
     <published>2026-12-29T18:00:00+01:00</published>
     <link href="https://losaxabibi.github.io/p12-lopez-diego/entradas/2026-12-29-mike-mentzer-heavy-duty.html" rel="alternate" type="text/html"/>
